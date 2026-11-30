@@ -16,4 +16,4 @@ Python, pandas, SQL, scipy, Power BI
 
 ## Data
 To be decided. Raw data is not included in this repository.
->>>>>>> a12b60e (Set up project structure and README)
+
